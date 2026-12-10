@@ -32,13 +32,16 @@ const Card = ({ project }: CardProps) => {
 		<div key={project.title} className="card outline-base-content shadow-sm">
 			<div className="card-body p-6">
 				<h3 className="card-title font-jetb text-lg">{project.title}</h3>
-				<p className="font-jetb text-sm opacity-80">{project.desc}</p>
 
-				<div className="mt-4 flex flex-wrap gap-2">
+				<div className="mt-3 flex flex-wrap gap-2">
 					{project.stack.map((badge) => (
 						<span key={badge} className="badge badge-soft font-jetb text-xs">{badge}</span>
 					))}
 				</div>
+				<hr className="my-4 border-base-content/75" />
+
+				<p className="font-jetb text-sm opacity-80">{project.desc}</p>
+				<hr className="my-4 border-base-content/30" />
 
 				<ul className="mt-4 list-disc ml-5 font-jetb text-xs opacity-80 space-y-1">
 					{project.points.map((pt) => <li key={pt}>{pt}</li>)}
